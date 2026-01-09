@@ -9,7 +9,7 @@ export const routes: Routes = [
   },
   {
     path: '',
-    redirectTo: 'task-list',
+    redirectTo: 'task-form',
     pathMatch: 'full'
   }
 ];
