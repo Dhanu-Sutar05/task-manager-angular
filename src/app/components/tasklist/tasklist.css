@@ -1,0 +1,14 @@
+.task {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button {
+  margin-left: auto;
+}

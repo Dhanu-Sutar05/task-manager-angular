@@ -1,0 +1,7 @@
+<div *ngFor="let task of taskService.getTasks()" class="task">
+  <input type="checkbox" [checked]="task.completed" (change)="taskService.toggleTask(task.id)" />
+  <span [class.done]="task.completed">
+    {{ task.title }} - {{ task.description }}
+  </span>
+  <button (click)="taskService.deleteTask(task.id)">Delete</button>
+</div>
